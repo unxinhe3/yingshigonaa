@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://unxinhe3.github.io/yingshigonaa/sitemap.xml
